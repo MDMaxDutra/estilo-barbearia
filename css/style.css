@@ -1,0 +1,253 @@
+/* ===== VARIÁVEIS CSS ===== */
+:root {
+    --bs-warning: #c8a97e;
+    --bs-warning-rgb: 200, 169, 126;
+    --bs-dark: #1a1a1a;
+    --bs-secondary: #2d2d2d;
+}
+
+/* ===== TIPOGRAFIA ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 300;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Georgia', serif;
+    font-weight: 700;
+}
+
+/* ===== NAVBAR PERSONALIZADA ===== */
+.navbar-brand {
+    font-family: 'Georgia', serif;
+    font-weight: 700;
+}
+
+.navbar-brand .logo-light {
+    height: 40px;
+    width: auto;
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover .logo-light {
+    transform: scale(1.1);
+}
+
+.navbar-nav .nav-link {
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 8px;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #c8a97e !important;
+    transform: translateY(-2px);
+}
+
+/* ===== HERO SECTION ===== */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)), 
+                url('../img/banner.jpg') center/cover no-repeat;
+    min-height: 100vh;
+    margin-top: 76px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-section h1 {
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+    letter-spacing: 2px;
+}
+
+.hero-section .lead {
+    font-size: 1.3rem;
+    opacity: 0.9;
+}
+
+/* ===== SEÇÕES GERAIS ===== */
+.py-6 {
+    padding: 6rem 0;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+/* ===== CARDS DE SERVIÇOS ===== */
+.card {
+    border: none;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4) !important;
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.1);
+}
+
+.card-body {
+    padding: 2rem;
+}
+
+/* ===== CAROUSEL DEPOIMENTOS ===== */
+.carousel-item {
+    padding: 2rem 0;
+}
+
+.blockquote {
+    font-style: italic;
+    font-size: 1.2rem;
+}
+
+.blockquote-footer {
+    color: #c8a97e !important;
+    font-size: 1rem;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 40px;
+    height: 40px;
+    background: #c8a97e;
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.8;
+}
+
+.carousel-control-prev {
+    left: -20px;
+}
+
+.carousel-control-next {
+    right: -20px;
+}
+
+/* ===== FORMULÁRIO ===== */
+.form-control {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 12px 15px;
+}
+
+.form-control:focus {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: #c8a97e;
+    box-shadow: 0 0 0 0.2rem rgba(200, 169, 126, 0.25);
+    color: white;
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.btn-light {
+    background: #c8a97e;
+    border: none;
+    color: #1a1a1a;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-light:hover {
+    background: #b8945e;
+    transform: translateY(-2px);
+}
+
+/* ===== BOTÕES ===== */
+.btn-outline-light {
+    border-width: 2px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+    background: #c8a97e;
+    border-color: #c8a97e;
+    transform: translateY(-2px);
+}
+
+/* ===== IMAGENS ===== */
+.img-fluid.rounded {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.img-fluid.rounded:hover {
+    transform: scale(1.02);
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+    
+    .py-6 {
+        padding: 4rem 0;
+    }
+    
+    .navbar-brand .logo-light {
+        height: 35px;
+    }
+    
+    .navbar-brand span {
+        font-size: 1.2rem !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-section .lead {
+        font-size: 1.1rem;
+    }
+    
+    .carousel-control-prev {
+        left: 10px;
+    }
+    
+    .carousel-control-next {
+        right: 10px;
+    }
+    
+    .navbar-brand .logo-light {
+        height: 30px;
+    }
+}
+
+/* ===== ANIMAÇÕES ===== */
+html {
+    scroll-behavior: smooth;
+}
+
+.card, .btn, .nav-link, .img-fluid {
+    transition: all 0.3s ease;
+}
+
+/* ===== UTILITÁRIOS PERSONALIZADOS ===== */
+.text-gold {
+    color: #c8a97e !important;
+}
+
+.bg-gradient-dark {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+}
